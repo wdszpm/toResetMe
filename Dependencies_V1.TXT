@@ -2,7 +2,7 @@ DEPENDENCY RECORD (DRAFT - prep lane, not operator-facing final)
 App: wdszpm
 Repo: wdszpm
 Sources read:
-  - Census: /home/hatch/workspace/Github_Analysis_V1/Census/wdszpm.JSON (13 files listed)
+  - Census: wdszpm.JSON (13 files listed)
   - Remote code via GitHub API (read-only): 2 program files read, 0 manifest file(s) read
 
 LIBRARIES:

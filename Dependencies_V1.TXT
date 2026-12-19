@@ -1,0 +1,24 @@
+DEPENDENCY RECORD (DRAFT - prep lane, not operator-facing final)
+App: wdszpm
+Repo: wdszpm
+Sources read:
+  - Census: /home/hatch/workspace/Github_Analysis_V1/Census/wdszpm.JSON (13 files listed)
+  - Remote code via GitHub API (read-only): 2 program files read, 0 manifest file(s) read
+
+LIBRARIES:
+  - stdlib used (Python standard library / runtime builtins, no external install): base64, json, os, sys, urllib, xml
+  - stdlib only - no external library imports proven in the program files read
+
+COMPANION APPLICATIONS:
+  - .github (named in code, evidence: gen_sponsors.py:63)
+  - Persona_Window (named in code, evidence: gen_board.py:112)
+  - Persona_Windows (named in code, evidence: gen_board.py:112)
+
+MODELS:
+  - none - this app loads no model named in its code or records
+
+PROGRAMS CALLED:
+  - none proven - no external program invocation found in the program files read
+
+UNPROVEN:
+  - library versions not shown as pinned above were not pinned anywhere in the code or manifests read - not guessed

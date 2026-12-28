@@ -50,197 +50,226 @@ The Model Editor is open source under the MIT License — anyone may use, copy, 
 
 Most of the estate lives in private repositories. Sponsors cannot open them, so here is the shape of the work in plain terms — one line each, kept evergreen on purpose: no versions, no dates, and no working details.
 
-- **Achievements Log** — the estate's honours list: a running log of instrument-proven achievements.
-- **Ai Comms** — a condensed machine-to-machine communication form the AI seats use between themselves.
-- **AI WorkSpace** — the offline management system for the PC: listeners, voice, model fetching, and wrappers.
-- **Antigravity Copilot** — an offline AI helper whose memory is plain files, so any model can pick up where the last one left off.
-- **Antigravity Copilot editor** — an offline AI copilot inside a code editor: load a model that runs on your own machine and work.
-- **Antigravity Copilot, command line** — a single-agent AI that runs from the command line on a local model, no account keys.
-- **Audit Box** — a sealed box where audit records are kept.
-- **Autostart Reproof** — an instrument that proves the system came back by itself after a real restart.
-- **Black Box Recorder** — a flight recorder for the PC: regular snapshots of programs, graphics, power, and system errors.
-- **Board Keeper** — the one keeper of the progress board's state, so the board never disagrees with itself.
-- **Book Reconciler** — keeps the estate's books and ledgers reconciled.
-- **Boot Singleton** — the singleness gate every resident program starts through, so nothing ever runs twice.
-- **Box Fence** — the fence that keeps sandboxed work inside its own box.
-- **Browser Node** — a browser-based worker node for the cluster.
-- **Bug Wall** — the running-app gate: a finished application is loaded fresh and made to prove its functions before it counts.
-- **Claim Log** — the log of who claimed which piece of work.
+### Ra and the crew
+
+- **Ra** — the system itself: the laptop and phone applications, each carrying the crew.
+- **Open Ra** — the one launcher that brings the whole system up, every resident and every seat window in order.
 - **Close Ra** — shuts the whole system down in one click, in an order that sticks.
-- **Command Server** — the PC's protected command door, open only to callers it can verify.
+- **Start Estate** — the estate's starter: one run brings the whole team up on the PC.
+- **Stop Estate** — stops the whole estate and holds it down, guards first, so nothing resurrects mid-stop.
+- **Ra Backup** — the estate backup and restore application, with its manifest and dependency ledger.
+- **Ra Self Check** — the system's standing self-check against its baseline: what differs, what is missing.
 - **Complex Agent** — a crew of AI models running locally on your own computer, directed from a chat window.
 - **Complex Agent, Slim** — a slimmed-down build of the crew idea, the same system in a lighter package.
-- **Contract Build Pipeline** — turns an agreed contract into a built, checked program.
-- **Control Terminal** — the owner's input terminal: start, stop, and commander dialogue in one window.
+- **Simple Bot** — a crew of bots: one front bot taking input, worker bots in their own processes.
+- **Antigravity Copilot** — an offline AI helper whose memory is plain files, so any model can pick up where the last one left off.
+- **Antigravity Copilot, command line** — a single-agent AI that runs from the command line on a local model, no account keys.
+- **Antigravity Copilot editor** — an offline AI copilot inside a code editor: load a model that runs on your own machine and work.
+- **Persona Windows** — the crew's windows: one per persona, tiled in a grid, each showing its persona's live feed.
+- **Persona Window** — one window for one persona, following the crew feed with only its own entries.
+- **Crew Personas** — the persona files of the crew: the standing instructions each seat loads before it works.
+- **Persona Memory** — per-persona memory stores for the crew seats.
+- **Crew Conversation** — the crew conversation itself: the seats take their turns through a shared feed.
 - **Conversation Organizer** — runs the crew's conversation cycles, assembling every seat's turn from the cycle record.
 - **Conversation Stitcher** — turns the crew's stitched conversation into sound, each member speaking in their own voice.
-- **Count Files** — a small utility that counts the files in a folder and reports the total.
 - **Crew Chain Keeper** — keeps the crew conversation moving without idle gaps.
-- **Crew Conversation** — the crew conversation itself: the seats take their turns through a shared feed.
-- **Crew Job Wrapper** — the envelope that carries a crew job through the queue in the exact shape the queue accepts.
-- **Crew Personas** — the persona files of the crew: the standing instructions each seat loads before it works.
-- **Crew Pixel Tracker** — turns finished work into a growing picture, one piece of colour per completed unit.
-- **Crew Pixel Viewer** — a small window that shows the crew's growing picture as it is painted.
-- **Crew Program Author** — the crew's program-writing pipeline: an order runs through the seats and comes back as a program.
-- **Crew Seat Call** — the small caller every program uses to talk to one crew seat's local model.
-- **Degenerate Output Guard** — stops model output that degenerates into repetition loops.
-- **Desktop Pet** — the website pet brought to the desktop: a little character that sits on the screen, talks, and reacts.
-- **Device Offline Orders** — work orders a device can carry and run while it is offline.
-- **Door Server** — the local door server for the cluster's web door.
-- **Drive Get** — a checksum-verified download helper for the file road.
-- **Drive Listener** — the program that carries out commands arriving through the file road on the PC.
-- **Drive Stall Recovery** — the recovery procedure for a stalled file sync, written as a program.
-- **Drive Stall Watchdog** — watches the file-sync leg and answers a stall the first responder cannot clear.
-- **Duke Beacon** — a small resident that makes the PC's state visible at a glance.
-- **Duke Pen** — the paper Duke and the Sun, living on the desktop as characters.
-- **Duke Postbox** — the crew's store-and-forward mailbox system.
-- **Duke Postbox Poller** — the PC's half of the postbox: polls the mailbox and consumes what arrives.
-- **Duke Voice** — the manager's voice as a program: callers send text, it comes back speakable.
-- **Duplicate Watch** — keeps a census of helper programs and reports any running more than once.
-- **Echo Confirmer** — the stall-recovery echo confirmer.
-- **Estate Housekeeper** — one careful run that renames and tidies the estate's files under the one naming law.
-- **Estate Organizer** — inventories the whole computer and tidies the programs folder.
-- **Estate State** — the standing record of what is and is not supposed to be running.
-- **Face Stand Check** — a watcher that proves the on-screen face stands as it should.
 - **Feed Post** — posts one line into the crew conversation feed.
-- **Fence Kill** — the kill hand for fenced sandbox sessions that cross their bounds.
-- **Fetch Knowledge** — the crew's internet reading tool: a question in plain words comes back as gathered pages.
-- **Fetch Model** — brings a model file from its public home into its proper place on the PC.
-- **File Manager** — carries out structured file-management jobs on the PC.
-- **Findings Queue Keeper** — one store for every estate finding: sweeps, fingerprints, gates, and the lessons ledger.
-- **Fix Runtime** — repairs a class of letter-case corruption in the runtime layer.
-- **Fix Syntax** — repairs single-letter case flips in Python files.
-- **Freshness Stamp** — the writer-side freshness stamp that marks how new a file is.
-- **Gate** — the review gate: every application is scanned, tested, and proven before it ships.
-- **GitHub Sync** — keeps the local estate and its repositories in step.
-- **Glimmer Keeper** — the keeper set for the default local model: launcher, keeper, partner, and healing.
-- **Heal Box** — the box where a program that failed its gate is healed and re-proven.
-- **Health Watch** — the operator's resident health monitor: disk, memory, graphics temperature, and more, checked on a rhythm.
-- **Held-Out Vault** — sealed test case sets, held apart so improvement work is judged fairly.
-- **Hub Process Watchdog** — watches the cluster hub process and revives it if it falls.
-- **Idle Offload** — watches the local model servers and unloads any model that has sat idle past its limit.
-- **Integrity Watch** — a continuous self-audit program for the estate's own files.
-- **Iris Image Inspect** — how the Observer looks at a finished picture, through the vision model.
-- **Kevin File Watcher** — the estate's file-location watcher, keeper of the one locations store.
+- **Loop Walls** — the two walls every crew message crosses, scrubbed and checked on the way in and out.
+- **Duke Pen** — the paper Duke and the Sun, living on the desktop as characters.
+- **Matrix Rain** — the falling code rain the persona windows wear, in each persona's own colour.
+- **Local Duke Window** — the owner's typing window to the local manager seat, accepting input at any moment.
+- **Control Terminal** — the owner's input terminal: start, stop, and commander dialogue in one window.
+- **Order Intake** — lets the owner give orders to the crew in his own words, through the manager's window.
+- **Orders Runner** — the self-running layer: works written schedule files one checked step at a time.
+- **Standing Loop Watch** — the watcher that keeps the order intake alive and healthy.
 - **Kevin Live Work** — the operator's live work engine: censuses the estate and works what it finds.
 - **Kevin Panel Feed** — fills the operator's pane with plain factual lines assembled from the estate.
-- **Killswitch** — one action closes all AI background activity, in order.
-- **Kokoro Render** — renders one text file to one spoken audio file with a local speech model.
-- **LLM Battery** — the question battery that tests what a language model really knows and how it answers.
-- **Local Duke Window** — the owner's typing window to the local manager seat, accepting input at any moment.
-- **Location Plugin** — the estate's one road to file and application locations, resolved by name at call time.
-- **Location Plugin Starter** — the starter package every application carries so its locations come from the one store.
-- **Loop Walls** — the two walls every crew message crosses, scrubbed and checked on the way in and out.
-- **Matrix Rain** — the falling code rain the persona windows wear, in each persona's own colour.
-- **Maya Media Render** — the picture-making program under the media lead, run when the graphics card has room.
-- **Maya Silence** — the receptionist's standing reports on what the crew is doing, assembled from fresh reads.
-- **Memory Compiler** — compiles the estate's memory files into usable packs: prompt packs, a retrieval index, and training data.
-- **Memory Store Creator** — creates the PC's memory store from scratch, in the real store's exact shape.
-- **Model Call** — runs one question against one model and prints the answer with its receipt.
-- **Model Editor Describe-It Plugin** — a plugin that connects a local language model to the 3D Model Editor.
-- **Model Park** — frees the graphics card on demand, parking model servers so they return exactly as they were.
-- **Model Workshop** — the workshop for AI model files: where models are checked, prepared, and kept in order.
-- **Move All Models** — the consolidation that brought every AI model into one single home folder.
-- **Move Synced Programs to PC Home** — the mover that brought programs home from the synced folder to the PC itself.
-- **Network Watch** — watches the network in stages, from router to internet, and answers what it finds.
-- **Offline Patch Kit** — the review gate and turn machinery for the local crew, fully offline.
-- **Online Lookup** — the laptop-side worker for online lookup: searches and fetches on the machine's own internet.
-- **Open Ra** — the one launcher that brings the whole system up, every resident and every seat window in order.
-- **Order Image Gen** — the intake's image-order runner, filing picture orders as queue jobs.
-- **Order Intake** — lets the owner give orders to the crew in his own words, through the manager's window.
-- **Order Seat Forward** — starts one seat's forwarder and proves the whole path to that seat's model.
-- **Order Seat Server** — stands up one crew seat's model server on the computer.
-- **Orders Runner** — the self-running layer: works written schedule files one checked step at a time.
-- **Outside Helper** — the black-box recorder and guardian service that watch the system from outside it.
-- **Paper Doll Walk** — the paper doll, walking: a single page generated by the Model Editor from its own model file.
-- **Payload Builder** — the one sanctioned command assembler for the file road, with result checking.
-- **PC Home Compare** — proves every live program runs from the PC's own programs home, by comparing the two lists.
-- **PC Operator** — the priority command operator for the PC: priority queue, preemption, and reason records.
-- **Persona Memory** — per-persona memory stores for the crew seats.
-- **Persona Window** — one window for one persona, following the crew feed with only its own entries.
-- **Persona Windows** — the crew's windows: one per persona, tiled in a grid, each showing its persona's live feed.
-- **Pixel Macro** — the screen-watch macro tool.
-- **Postbox Freight Send** — sends one file through the mailbox as checked freight, with a manifest.
-- **Postbox Mailbox Repair** — the repair tool for a jammed postbox.
-- **PowerShell Gate** — the one shared door every program uses to start a shell: one at a time, spaced and orderly.
-- **Profile support files** — the staged kit behind the account's public pages.
+- **Sarah Seal** — the programmer's keyed signature system, so crew-written programs carry a provable author seal.
+- **Desktop Pet** — the website pet brought to the desktop: a little character that sits on the screen, talks, and reacts.
+
+### The cluster and its devices
+
+- **Xubuntu Cluster Node** — turns a Linux machine into a compute node that takes jobs over the local network.
 - **Pup Face** — the on-screen face for a cluster device.
-- **Pup0 Battery** — the proof battery for the Linux cluster node's readiness.
+- **Browser Node** — a browser-based worker node for the cluster.
+- **Door Server** — the local door server for the cluster's web door.
+- **Hub Process Watchdog** — watches the cluster hub process and revives it if it falls.
+- **toResetMe Cluster** — the cluster door and device work for the business's machines.
+- **toResetMe Cluster, iPhone** — the iPhone side of the cluster door.
+- **Device Offline Orders** — work orders a device can carry and run while it is offline.
+- **Worker Ladder** — a test rig answering one question: how many small models can work at once.
 - **Pup0 Standup** — brings the Linux cluster node up in order.
-- **Puppy Proofs** — end-to-end proof drivers for the independence list: questions, image orders, and quests.
-- **Qrcodegen** — a QR code generator library carried for the estate's programs.
+
+### Queue, orders, and dispatch
+
+- **Queue Manager** — the bookkeeper of the work queue: every job, its state, and its verdict.
 - **Queue Bridge Keeper** — the ferry between the shared queue inbox and the queue's own home on the PC.
 - **Queue File Job** — the small tool that files a job into the work queue in the queue's exact format.
 - **Queue Guardian** — a small resident outside the queue that keeps the queue's own keepers alive.
-- **Queue Manager** — the bookkeeper of the work queue: every job, its state, and its verdict.
-- **Ra** — the system itself: the laptop and phone applications, each carrying the crew.
-- **Ra Backup** — the estate backup and restore application, with its manifest and dependency ledger.
-- **Ra Self Check** — the system's standing self-check against its baseline: what differs, what is missing.
-- **Release Watch** — the release watcher for the tools and model sources the estate depends on.
-- **Resource Manager** — the standing resource manager for the whole device, sampling every process.
-- **Resource Watchdog** — the watcher of the watcher: checks the resource manager's heartbeat and restarts it.
-- **Road Packer** — packs work for the road between machines.
-- **Sarah Seal** — the programmer's keyed signature system, so crew-written programs carry a provable author seal.
-- **Screen Watch** — the estate's screen watcher, keeping a small rolling set of frames.
-- **Seal Gate** — the file seal registry gate.
+- **Crew Job Wrapper** — the envelope that carries a crew job through the queue in the exact shape the queue accepts.
+- **Findings Queue Keeper** — one store for every estate finding: sweeps, fingerprints, gates, and the lessons ledger.
+- **Board Keeper** — the one keeper of the progress board's state, so the board never disagrees with itself.
+- **Claim Log** — the log of who claimed which piece of work.
+- **Token Meter Dispatch** — dispatch templates with careful token counting for crew work briefs.
+- **Order Image Gen** — the intake's image-order runner, filing picture orders as queue jobs.
+- **Order Seat Forward** — starts one seat's forwarder and proves the whole path to that seat's model.
+- **Order Seat Server** — stands up one crew seat's model server on the computer.
+
+### Models and memory
+
+- **Glimmer Keeper** — the keeper set for the default local model: launcher, keeper, partner, and healing.
+- **Model Call** — runs one question against one model and prints the answer with its receipt.
+- **Model Park** — frees the graphics card on demand, parking model servers so they return exactly as they were.
+- **Model Workshop** — the workshop for AI model files: where models are checked, prepared, and kept in order.
+- **Fetch Model** — brings a model file from its public home into its proper place on the PC.
+- **Move All Models** — the consolidation that brought every AI model into one single home folder.
+- **Idle Offload** — watches the local model servers and unloads any model that has sat idle past its limit.
+- **Server Guard** — the never-blocking model server guard: health, graphics residency, and a real generation probe.
 - **Seat Forwarder** — gives a second seat its own address onto a shared model server.
 - **Seat Terminal Proof** — a watcher that proves a seat server starts on demand with no stray terminal window.
+- **Memory Compiler** — compiles the estate's memory files into usable packs: prompt packs, a retrieval index, and training data.
+- **Memory Store Creator** — creates the PC's memory store from scratch, in the real store's exact shape.
+- **toResetMe Offline Memory** — an offline memory store the systems can carry with them.
+- **Ai Comms** — a condensed machine-to-machine communication form the AI seats use between themselves.
+- **LLM Battery** — the question battery that tests what a language model really knows and how it answers.
+- **Trace Replay** — a record-and-replay program for runs across a model boundary.
+
+### Voice, media, and faces
+
+- **Duke Voice** — the manager's voice as a program: callers send text, it comes back speakable.
+- **Kokoro Render** — renders one text file to one spoken audio file with a local speech model.
+- **Voice Player** — the laptop's single voice queue: everything spoken goes through it in arrival order.
+- **Maya Media Render** — the picture-making program under the media lead, run when the graphics card has room.
+- **Maya Silence** — the receptionist's standing reports on what the crew is doing, assembled from fresh reads.
+- **Iris Image Inspect** — how the Observer looks at a finished picture, through the vision model.
+- **Text Layer** — puts true words and numbers onto pictures.
+- **Video Gen** — the estate's video maker, rendering short clips from banked prompt packs.
+- **Web Pet** — the website chat with the animated pet built in, dancing and reacting while visitors chat.
+- **Paper Doll Walk** — the paper doll, walking: a single page generated by the Model Editor from its own model file.
+- **Face Stand Check** — a watcher that proves the on-screen face stands as it should.
+- **Crew Pixel Tracker** — turns finished work into a growing picture, one piece of colour per completed unit.
+- **Crew Pixel Viewer** — a small window that shows the crew's growing picture as it is painted.
+- **toResetMe Voice** — the business's voice work: rendering and playback.
+- **Model Editor Describe-It Plugin** — a plugin that connects a local language model to the 3D Model Editor.
+
+### Gates, proofs, and quality
+
+- **Gate** — the review gate: every application is scanned, tested, and proven before it ships.
+- **Heal Box** — the box where a program that failed its gate is healed and re-proven.
+- **Bug Wall** — the running-app gate: a finished application is loaded fresh and made to prove its functions before it counts.
+- **Seal Gate** — the file seal registry gate.
+- **Held-Out Vault** — sealed test case sets, held apart so improvement work is judged fairly.
 - **Self Correct** — checkers that read code and finished work, find mistakes, and verify fixes before anything is called done.
-- **Server Guard** — the never-blocking model server guard: health, graphics residency, and a real generation probe.
-- **Si Scientist** — a standalone Android scientific analyst application for harmonic resonance research.
-- **Silence Monitor** — watches for a crew seat going quiet longer than it should.
-- **Simple Bot** — a crew of bots: one front bot taking input, worker bots in their own processes.
-- **Skeletons** — the starting frames: one good example of every kind of file, so new programs begin from something that works.
+- **Offline Patch Kit** — the review gate and turn machinery for the local crew, fully offline.
+- **Step Check** — the step-boundary checker run before a step is reported.
+- **Autostart Reproof** — an instrument that proves the system came back by itself after a real restart.
+- **PC Home Compare** — proves every live program runs from the PC's own programs home, by comparing the two lists.
+- **Puppy Proofs** — end-to-end proof drivers for the independence list: questions, image orders, and quests.
+- **Pup0 Battery** — the proof battery for the Linux cluster node's readiness.
 - **Solution Scan** — scans open-source project code for working solutions to the estate's standing problems.
 - **Source Auditor** — audits source code the estate brings in from outside.
-- **Standing Loop Watch** — the watcher that keeps the order intake alive and healthy.
-- **Start Estate** — the estate's starter: one run brings the whole team up on the PC.
+- **Audit Box** — a sealed box where audit records are kept.
+- **Integrity Watch** — a continuous self-audit program for the estate's own files.
+- **Contract Build Pipeline** — turns an agreed contract into a built, checked program.
+
+### Watchers, health, and recovery
+
+- **Health Watch** — the operator's resident health monitor: disk, memory, graphics temperature, and more, checked on a rhythm.
+- **Resource Manager** — the standing resource manager for the whole device, sampling every process.
+- **Resource Watchdog** — the watcher of the watcher: checks the resource manager's heartbeat and restarts it.
+- **Watchdog Supervisor** — the supervisor over the stall watchdog: no guard sleeps unwatched.
+- **Watch Engine** — watches the work engine for real progress, counting only true signs of life.
+- **Silence Monitor** — watches for a crew seat going quiet longer than it should.
+- **Duplicate Watch** — keeps a census of helper programs and reports any running more than once.
+- **Degenerate Output Guard** — stops model output that degenerates into repetition loops.
 - **Start What's Missing** — the sweep that keeps the estate complete, starting every wanted program that is not running.
-- **Step Check** — the step-boundary checker run before a step is reported.
-- **Stop Estate** — stops the whole estate and holds it down, guards first, so nothing resurrects mid-stop.
-- **Sudo Service** — an approval-gated path for the rare step that needs administrator rights.
 - **Sweep** — checks the standing list of programs that should be running and starts any that are missing.
 - **Sweep Caller** — runs the standing start-what's-missing sweep on its rhythm.
+- **Window Keeper** — keeps the estate's relaunch windows alive, reviving any that fall.
+- **Screen Watch** — the estate's screen watcher, keeping a small rolling set of frames.
+- **Black Box Recorder** — a flight recorder for the PC: regular snapshots of programs, graphics, power, and system errors.
+- **Outside Helper** — the black-box recorder and guardian service that watch the system from outside it.
+- **Network Watch** — watches the network in stages, from router to internet, and answers what it finds.
+- **Update Sentinel** — detects a system update and writes the recovery census of open work.
+- **Estate State** — the standing record of what is and is not supposed to be running.
+- **Release Watch** — the release watcher for the tools and model sources the estate depends on.
+- **Boot Singleton** — the singleness gate every resident program starts through, so nothing ever runs twice.
+- **Killswitch** — one action closes all AI background activity, in order.
+- **Sudo Service** — an approval-gated path for the rare step that needs administrator rights.
+
+### Roads: files, postbox, and network
+
+- **Drive Listener** — the program that carries out commands arriving through the file road on the PC.
+- **Drive Get** — a checksum-verified download helper for the file road.
+- **Drive Stall Recovery** — the recovery procedure for a stalled file sync, written as a program.
+- **Drive Stall Watchdog** — watches the file-sync leg and answers a stall the first responder cannot clear.
+- **Duke Postbox** — the crew's store-and-forward mailbox system.
+- **Duke Postbox Poller** — the PC's half of the postbox: polls the mailbox and consumes what arrives.
+- **Postbox Freight Send** — sends one file through the mailbox as checked freight, with a manifest.
+- **Postbox Mailbox Repair** — the repair tool for a jammed postbox.
+- **Payload Builder** — the one sanctioned command assembler for the file road, with result checking.
+- **Command Server** — the PC's protected command door, open only to callers it can verify.
+- **PC Operator** — the priority command operator for the PC: priority queue, preemption, and reason records.
+- **Tunnel Guardian** — the resident guardian of the PC's communication legs.
+- **Tunnel Verdict Beacon** — the verdict mathematics of the tunnel estate: fresh evidence plus advancing progress means alive.
+- **Duke Beacon** — a small resident that makes the PC's state visible at a glance.
 - **Sync Scheduler** — the staged local mover that flushes the file-road lanes, commands first.
+- **File Manager** — carries out structured file-management jobs on the PC.
+- **Kevin File Watcher** — the estate's file-location watcher, keeper of the one locations store.
+- **Location Plugin** — the estate's one road to file and application locations, resolved by name at call time.
+- **Location Plugin Starter** — the starter package every application carries so its locations come from the one store.
+- **Move Synced Programs to PC Home** — the mover that brought programs home from the synced folder to the PC itself.
+- **Estate Housekeeper** — one careful run that renames and tidies the estate's files under the one naming law.
+- **Estate Organizer** — inventories the whole computer and tidies the programs folder.
 - **System Files** — the team's standing system files.
 - **System Logger** — full diagnostics for the estate, feeding the crew's picture of the machine.
-- **Text Layer** — puts true words and numbers onto pictures.
-- **Token Meter Dispatch** — dispatch templates with careful token counting for crew work briefs.
+- **Achievements Log** — the estate's honours list: a running log of instrument-proven achievements.
+- **GitHub Sync** — keeps the local estate and its repositories in step.
+- **Freshness Stamp** — the writer-side freshness stamp that marks how new a file is.
+- **Echo Confirmer** — the stall-recovery echo confirmer.
+- **Wedge Cut** — cuts one wedged command loose without touching any resident program.
+- **Fence Kill** — the kill hand for fenced sandbox sessions that cross their bounds.
+- **Box Fence** — the fence that keeps sandboxed work inside its own box.
+- **PowerShell Gate** — the one shared door every program uses to start a shell: one at a time, spaced and orderly.
+- **Fetch Knowledge** — the crew's internet reading tool: a question in plain words comes back as gathered pages.
+- **Web Fetch** — the crew's internet research tool: a web address comes back as readable text.
+- **Web Search** — gives the local models a way to search the web.
+- **Online Lookup** — the laptop-side worker for online lookup: searches and fetches on the machine's own internet.
+- **Road Packer** — packs work for the road between machines.
+
+### The business: toResetMe
+
+- **toResetMe Spec** — the written specification the business's tools are built to.
+- **toResetMe Suspended Work** — work paused in good order, kept ready to resume.
+- **toResetMe Webchat Agent** — the website chat agent's own home.
+- **Webchat** — the website chat window and its styling, forks kept frozen as they were proven.
+- **Web Chat** — a chat window for a website, answered by an assistant on the owner's own computer.
+- **WebLLM Adapter** — an adapter for running language models in the browser at speed.
+
+### Tools
+
+- **Toolbox** — a box of small tools, each one doing a single job.
 - **Tool Dispatcher** — the system's single doorway for seat tools, checked against the registry.
 - **Tool Forge** — the crew's tool builder: a small program goes through review and comes out a standing tool.
 - **Tool Registry** — the one list every tool call is checked against.
-- **Toolbox** — a box of small tools, each one doing a single job.
+- **Crew Seat Call** — the small caller every program uses to talk to one crew seat's local model.
+- **Crew Program Author** — the crew's program-writing pipeline: an order runs through the seats and comes back as a program.
+- **Count Files** — a small utility that counts the files in a folder and reports the total.
+- **Qrcodegen** — a QR code generator library carried for the estate's programs.
+- **Trash Eraser** — a small tool for clearing out trash files for good.
+- **Fix Runtime** — repairs a class of letter-case corruption in the runtime layer.
+- **Fix Syntax** — repairs single-letter case flips in Python files.
+- **Skeletons** — the starting frames: one good example of every kind of file, so new programs begin from something that works.
+- **Book Reconciler** — keeps the estate's books and ledgers reconciled.
+- **Si Scientist** — a standalone Android scientific analyst application for harmonic resonance research.
+- **AI WorkSpace** — the offline management system for the PC: listeners, voice, model fetching, and wrappers.
+- **Profile support files** — the staged kit behind the account's public pages.
+- **toResetMe Tools** — the business's tool suite.
+- **toResetMe Toolbox Core** — the shared core the business's small tools are built on.
 - **toResetMe Argument Validator** — checks a tool's arguments before the tool runs.
-- **toResetMe Cluster** — the cluster door and device work for the business's machines.
-- **toResetMe Cluster, iPhone** — the iPhone side of the cluster door.
 - **toResetMe Cycle Finder** — finds loops and cycles in tool work before they waste effort.
 - **toResetMe JSON Extractor** — pulls clean structured data out of messy text.
-- **toResetMe Offline Memory** — an offline memory store the systems can carry with them.
-- **toResetMe Spec** — the written specification the business's tools are built to.
-- **toResetMe Suspended Work** — work paused in good order, kept ready to resume.
-- **toResetMe Toolbox Core** — the shared core the business's small tools are built on.
-- **toResetMe Tools** — the business's tool suite.
-- **toResetMe Voice** — the business's voice work: rendering and playback.
-- **toResetMe Webchat Agent** — the website chat agent's own home.
-- **Trace Replay** — a record-and-replay program for runs across a model boundary.
-- **Trash Eraser** — a small tool for clearing out trash files for good.
-- **Tunnel Guardian** — the resident guardian of the PC's communication legs.
-- **Tunnel Verdict Beacon** — the verdict mathematics of the tunnel estate: fresh evidence plus advancing progress means alive.
-- **Update Sentinel** — detects a system update and writes the recovery census of open work.
-- **Video Gen** — the estate's video maker, rendering short clips from banked prompt packs.
-- **Voice Player** — the laptop's single voice queue: everything spoken goes through it in arrival order.
-- **Watch Engine** — watches the work engine for real progress, counting only true signs of life.
-- **Watchdog Supervisor** — the supervisor over the stall watchdog: no guard sleeps unwatched.
-- **Web Chat** — a chat window for a website, answered by an assistant on the owner's own computer.
-- **Web Fetch** — the crew's internet research tool: a web address comes back as readable text.
-- **Web Pet** — the website chat with the animated pet built in, dancing and reacting while visitors chat.
-- **Web Search** — gives the local models a way to search the web.
-- **Webchat** — the website chat window and its styling, forks kept frozen as they were proven.
-- **WebLLM Adapter** — an adapter for running language models in the browser at speed.
-- **Wedge Cut** — cuts one wedged command loose without touching any resident program.
-- **Window Keeper** — keeps the estate's relaunch windows alive, reviving any that fall.
-- **Worker Ladder** — a test rig answering one question: how many small models can work at once.
-- **Xubuntu Cluster Node** — turns a Linux machine into a compute node that takes jobs over the local network.
+- **Pixel Macro** — the screen-watch macro tool.
 
 ---
 
